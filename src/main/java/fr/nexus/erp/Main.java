@@ -4,7 +4,7 @@ public class Main {
 
     public static void main(String[] args){
 
-        int accreditation = 6;
+        int accreditation = 6;//Pour tester
 
         if (!SystemBoot.checkAccess(accreditation)) {
 
